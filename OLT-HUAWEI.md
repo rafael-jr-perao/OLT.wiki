@@ -2,19 +2,23 @@
 <p align="center"><i>Repository for versioning and project documentation used during the series of articles on GitHub.</i></p>
 
 ***
-## Configuração de DATA e HORA
-`timezone gmt- 03:00`
-
-`time 2026-04-18 17:35:00`
-
-`time date-format DD-MM-YYYY`
-
-`display time`
-
+<h4 align="center"> Primeiro acesso na OLT. </h4>
 
 ***
-######################## Desbloqueando usuarios bloqueados na OLT Huawei #########################
+Huawei OLT Default control Card (MCUD,SCUN) 
+ETH port IP: 10.11.104.2/24. 
+Huawei OLT Standard login: root, password: admin (a partir do R017 = admin123).
+modelo 5600 -> root e admin
+modelo 5800 -> root e admin123
+
 ***
+<h4 align="center">Desbloqueando usuarios bloqueados na OLT Huawei</h4>
+
+***
+> MA5603T(config)# sysname OLT-NAME
+> OLT-NAME(config)#
+
+
 
 
 
