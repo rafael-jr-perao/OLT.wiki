@@ -22,16 +22,18 @@
 <h4 align="center">Configurando a Gerencia OutBand</h4>
 
 ***
-MA5800-X7(config)# interface meth 0
-MA5800-X7(config-if-meth0)# description Gerencia-Out-Band
-MA5800-X7(config-if-meth0)# ip address 10.99.99.2 30
-MA5800-X7(config-if-meth0)# quit
-MA5800-X7(config)# ip route-static 0.0.0.0 0.0.0.0 10.99.99.1
-                                                   [Gateway]
-MA5800-X7(config)#  display interface meth 0
-MA5800-X7(config)#
-MA5800-X7(config)# display ip routing-table
-***
+> MA5800-X7(config)# interface meth 0<br>
+> MA5800-X7(config-if-meth0)# description Gerencia-Out-Band<br>
+> MA5800-X7(config-if-meth0)# ip address 10.99.99.2 30<br>
+> MA5800-X7(config-if-meth0)# quit<br>
+> MA5800-X7(config)# ip route-static 0.0.0.0 0.0.0.0 10.99.99.1<br>
+>                                                    [Gateway]<br>
+> MA5800-X7(config)#  display interface meth 0<br>
+> MA5800-X7(config)#<br>
+> MA5800-X7(config)# display ip routing-table<br>
+
+
+
 
 
 
