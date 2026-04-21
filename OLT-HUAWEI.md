@@ -20,6 +20,8 @@
 ***
 
 
+
+
 MA5800-X7(config)# `display terminal user online`
 
 MA5800-X7(config)# `display client `
@@ -39,6 +41,9 @@ MA5800-X7(config)# display terminal ip-address locked
 MA5800-X7(config)# terminal unlock ip-address
 
 
+***
+> > > Desbloqueando usuarios bloqueados na OLT Huawei
+***
 
 
 
