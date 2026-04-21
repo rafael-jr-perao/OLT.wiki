@@ -27,7 +27,7 @@
 > MA5800-X7(config-if-meth0)# ip address 10.99.99.2 30<br>
 > MA5800-X7(config-if-meth0)# quit<br>
 > MA5800-X7(config)# ip route-static 0.0.0.0 0.0.0.0 10.99.99.1<br>
->                                                    [Gateway]<br>
+>  &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp[Gateway]<br>
 > MA5800-X7(config)#  display interface meth 0<br>
 > MA5800-X7(config)#<br>
 > MA5800-X7(config)# display ip routing-table<br>
