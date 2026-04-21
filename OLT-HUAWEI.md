@@ -1,10 +1,7 @@
-### OLT HUAWEI - COMMANDS
-
-***
-
-<h1 align="center">OLT Huawei - configuração e troubleshooting</h1>
+<h3 align="center">OLT Huawei - configuração e troubleshooting</h3>
 <p align="center"><i>Repository for versioning and project documentation used during the series of articles on GitHub.</i></p>
 
+***
 ## Configuração de DATA e HORA
 `timezone gmt- 03:00`
 
