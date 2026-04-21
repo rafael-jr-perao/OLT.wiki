@@ -7,11 +7,8 @@
 
 ## Configuração de DATA e HORA
 `timezone gmt- 03:00`
-
 `time 2026-04-18 17:35:00`
-
 `time date-format DD-MM-YYYY`
-
 `display time`
 
 
