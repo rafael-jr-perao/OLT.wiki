@@ -18,30 +18,6 @@ modelo 5800 -> root e admin123
 > MA5603T(config)# sysname OLT-NAME
 > OLT-NAME(config)#
 
-
-
-
-
-
-> MA5800-X7(config)# `display terminal user online`
-
-> MA5800-X7(config)# `display client `
-
-> MA5800-X7(config)#  `client kickoff 2`
-
-> --> Para ver se tem usuario bloqueado pelo nome na OLT e desbloquear:
-
-> MA5800-X7(config)# display terminal user locked all
-
-> MA5800-X7(config)# terminal unlock user
-
-> --> Para ver se tem usuario bloqueado pelo IP na OLT e desbloquear:
-
-> MA5800-X7(config)# display terminal ip-address locked
-
-> MA5800-X7(config)# terminal unlock ip-address
-
-
 ***
 <h4 align="center">Desbloqueando usuarios bloqueados na OLT Huawei</h4>
 
