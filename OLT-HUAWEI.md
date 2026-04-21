@@ -12,15 +12,25 @@
 > modelo 5800 -> root e admin123<br>
 
 ***
-<h4 align="center">Desbloqueando usuarios bloqueados na OLT Huawei</h4><br>
+<h4 align="center">Alterando o hostname</h4>
 
 ***
 > MA5603T(config)# sysname OLT-NAME<br>
 > OLT-NAME(config)#
 
 ***
-<h5 align="center">Desbloqueando usuarios bloqueados na OLT Huawei</h5>
+<h4 align="center">Configurando a Gerencia OutBand</h4>
 
+***
+MA5800-X7(config)# interface meth 0
+MA5800-X7(config-if-meth0)# description Gerencia-Out-Band
+MA5800-X7(config-if-meth0)# ip address 10.99.99.2 30
+MA5800-X7(config-if-meth0)# quit
+MA5800-X7(config)# ip route-static 0.0.0.0 0.0.0.0 10.99.99.1
+                                                   [Gateway]
+MA5800-X7(config)#  display interface meth 0
+MA5800-X7(config)#
+MA5800-X7(config)# display ip routing-table
 ***
 
 
@@ -30,3 +40,4 @@
 
 
 
+> 
