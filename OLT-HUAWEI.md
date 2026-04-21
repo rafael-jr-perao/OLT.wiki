@@ -1,8 +1,8 @@
-<h3 align="center">OLT Huawei - configuração e troubleshooting</h3>
-<p align="center"><i>Repository for versioning and project documentation used during the series of articles on GitHub.</i></p>
+<h4 align="center">OLT Huawei - configuração e troubleshooting</h4>
+<p align="center">Este documento descreve os principais comandos das OLT Huawei, para o comissionamento e o troubleshooting da OLT.</p>
 
 ***
-<h4 align="center"> Primeiro acesso na OLT. </h4>
+<h5 align="center"> Primeiro acesso na OLT. </h5>
 
 ***
 Huawei OLT Default control Card (MCUD,SCUN) 
@@ -12,15 +12,15 @@ modelo 5600 -> root e admin
 modelo 5800 -> root e admin123
 
 ***
-<h4 align="center">Desbloqueando usuarios bloqueados na OLT Huawei</h4>
+<h5 align="center">Desbloqueando usuarios bloqueados na OLT Huawei</h5>
 
 ***
 > MA5603T(config)# sysname OLT-NAME
-
+>
 > OLT-NAME(config)#
 
 ***
-<h4 align="center">Desbloqueando usuarios bloqueados na OLT Huawei</h4>
+<h5 align="center">Desbloqueando usuarios bloqueados na OLT Huawei</h5>
 
 ***
 
